@@ -4,8 +4,7 @@ uvicorn[standard]
 python-multipart
 
 # For the ASI uAgent
-uagents
-
+uagents==0.16.0
 # For interacting with APIs
 openai>=1.3.0
 requests>=2.31.0

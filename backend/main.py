@@ -45,7 +45,7 @@ class StorageResponse(Model):
 # --- Configuration ---
 # IMPORTANT: This address will be printed when you run oracle_agent.py.
 # We will copy/paste the real address here before we run this server.
-ORACLE_AGENT_ADDRESS = "agent1q..." # Placeholder
+ORACLE_AGENT_ADDRESS = "agent1qg6d93tz6u9wm9wfgnnrxzcuuqdvuee80yefuee0gzkqm5vk0rgn555chrd" # Placeholder
 
 
 # --- FastAPI App Setup ---
