@@ -9,6 +9,5 @@ uagents
 # For interacting with APIs
 openai>=1.3.0
 requests>=2.31.0
-
-# For environment variables
 python-dotenv
+httpx
